@@ -17,4 +17,4 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "testing web"
+      - run: echo "testing the web service"
