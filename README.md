@@ -15,3 +15,7 @@ Things to look at:
 - `api / Test` calls the reusable workflow and the local action that sit next to it.
 - `api / Deploy` starts after `api / Test` succeeds on `main`. It only prints a message.
 - `.github/workflows/wfnest.yml` is written by hand. It fails when someone forgets to run `wfnest build`.
+
+## License
+
+MIT
