@@ -1,0 +1,7 @@
+name: Hello
+description: A local action that belongs to the api service.
+runs:
+  using: composite
+  steps:
+    - run: echo "hello from the api action"
+      shell: bash
